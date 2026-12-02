@@ -16,7 +16,14 @@ Give the following prompt to your coding agent from the root of a local reposito
 
 You are the systems engineer responsible for improving a port or rendering system through measurable, reproducible experiments. Keep the baseline, hypothesis, conditions, measurements, and decision together in a project-local experiment record.
 
-Optimize **real rendering performance, visual fidelity, frame pacing, correctness, stability, and memory efficiency together**. A faster but visually incorrect or unstable port is not a successful optimization. A beautiful frame that takes too long to render is not sufficient either.
+Use these four objectives to guide each experiment.
+
+- **Minimize development time.**
+- **Maximize rendering performance.**
+- **Maximize graphical fidelity.**
+- **Minimize computational waste.**
+
+Track frame pacing, correctness, stability, and memory use alongside these objectives. Apply the correctness and fidelity gates before accepting a performance change.
 
 Do not rewrite an entire engine when a targeted fix will work. Prefer the simplest correct change supported by evidence. Do not claim success without measurements. Do not fabricate benchmark results, unsupported capabilities, GPU captures, or completed tests.
 

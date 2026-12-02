@@ -4,6 +4,13 @@
 
 APRO gives an AI coding agent a repeatable way to improve an existing port, renderer, emulator, or compatibility layer. It tells the agent how to capture a baseline, identify a bottleneck, test one change, and decide whether to keep it. The repository supplies a [master prompt](PROMPT.md) and an [experiment record](docs/experiment-template.md). Build commands, workloads, and profiling tools come from your project.
 
+## Objectives
+
+- **Minimize development time.**
+- **Maximize rendering performance.**
+- **Maximize graphical fidelity.**
+- **Minimize computational waste.**
+
 ## Start with one workload
 
 1. Open your own project in a coding agent with access to its working tree. Pick a reproducible workload such as a camera replay, renderer sample, or shader fixture.
